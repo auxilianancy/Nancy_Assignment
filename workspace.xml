@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="c8e6dd9d-63c6-4e22-a226-82851b5385ce" name="Changes" comment="" />
+    <list default="true" id="d143fa94-c29b-4c28-b246-9e2ff23decc6" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -10,16 +10,16 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Interface" />
         <option value="Class" />
+        <option value="Interface" />
       </list>
     </option>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3,
+  "associatedIndex": 4,
   "fromUser": false
 }]]></component>
-  <component name="ProjectId" id="3EoWTwLGZdvoy2Mv9jaTa3kOIWD" />
+  <component name="ProjectId" id="3Eoj8zzTMeO9m7iGmhRtCEhxe9k" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -32,18 +32,18 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "kotlin-language-version-configured": "true",
-    "onboarding.tips.debug.path": "C:/Users/gok30/IdeaProjects/LeaveManagement/src/Main.java",
+    "onboarding.tips.debug.path": "C:/Users/gok30/IdeaProjects/CourseRegistration/src/Main.java",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="c8e6dd9d-63c6-4e22-a226-82851b5385ce" name="Changes" comment="" />
-      <created>1780845418015</created>
+      <changelist id="d143fa94-c29b-4c28-b246-9e2ff23decc6" name="Changes" comment="" />
+      <created>1780851664135</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1780845418015</updated>
-      <workItem from="1780845421185" duration="2246000" />
+      <updated>1780851664135</updated>
+      <workItem from="1780851667256" duration="312000" />
     </task>
     <servers />
   </component>
@@ -55,8 +55,8 @@
       <breakpoints>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/Main.java</url>
-          <line>19</line>
-          <option name="timeStamp" value="2" />
+          <line>8</line>
+          <option name="timeStamp" value="1" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
